@@ -1,0 +1,2 @@
+## Disclaimer
+**Disclaimer:** This repository is for educational and research purposes only. Nothing contained in this project constitutes investment, financial, or professional advice. Use the forecasts and models at your own risk.
